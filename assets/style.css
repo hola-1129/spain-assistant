@@ -802,7 +802,7 @@ a.card:hover .card-cta { text-decoration: underline; }
 /* ── 多方视角（media_news）──────────────────────────────── */
 .section-note { color: var(--muted, #6b7280); font-size: .85rem; margin: -.4rem 0 .9rem; }
 .media-list { display: grid; gap: 1rem; }
-.card--media { border-top: 3px solid #4338ca; cursor: default; }
+.card--media { border-top: 3px solid #4338ca; }
 .card .badge.cred-badge { color: #fff !important; font-size: .7rem; border: none; }
 .card .badge.cred-high { background: #15803d !important; }
 .card .badge.cred-mid  { background: #b45309 !important; }
@@ -829,3 +829,10 @@ a.card:hover .card-cta { text-decoration: underline; }
   .media-facts { grid-template-columns: minmax(0, 1fr); gap: .1rem 0; }
   .media-facts dt { margin-top: .35rem; }
 }
+.card-sources { font-size: .74rem; margin: .35rem 0 0; line-height: 1.5; color: var(--muted, #6b7280); }
+.card-sources span { font-weight: 600; }
+.card--media .card-more { font-size: .75rem; color: #4338ca; margin-left: auto; }
+.article-content .badge.cred-badge { color: #fff !important; border: none; }
+.article-content .badge.cred-high { background: #15803d !important; }
+.article-content .badge.cred-mid  { background: #b45309 !important; }
+.article-content .badge.cred-low  { background: #b91c1c !important; }
