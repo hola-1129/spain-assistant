@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7b648ee4b7070d966e82701a4fb7d7a0@spain-assistant.madrid
+DTSTAMP:20261130T123448Z
+DTSTART;TZID=Europe/Madrid:20261222T170000
+DTEND;TZID=Europe/Madrid:20270103T223000
+SUMMARY:Cineteca Madrid 12月圣诞家庭影展系列
+DESCRIPTION:涵盖‘永远的经典’（冬季/圣诞主题大师电影）、‘家庭圣诞’（吉姆·汉森与Muppets专题）、第九届Animario国际动画节（爱沙尼亚为主
+LOCATION:Cineteca Madrid, Matadero Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/cineteca-madrid-ofrece-en-diciembre-una-navidad-de-cine-en-familia-grandes-clasicos-y-el-festival-internacional-animario/
+END:VEVENT
+END:VCALENDAR

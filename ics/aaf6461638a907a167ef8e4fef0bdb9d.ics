@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aaf6461638a907a167ef8e4fef0bdb9d@spain-assistant.madrid
+DTSTAMP:20261130T123448Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270222
+SUMMARY:AULA国际教育展
+DESCRIPTION:西班牙规模最大的教育综合展，涵盖中小学、大学、语言学校及职业教育，为华人家庭提供权威升学路径与本地化教育服务。\n\n原文链接：https:
+LOCATION:IFEMA
+URL:https://www.ifema.es/aula
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c1224caefd686148a6c21ee0dad38f1a@spain-assistant.madrid
+DTSTAMP:20261130T123448Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261224
+SUMMARY:Starlite马德里星光文化节
+DESCRIPTION:融合音乐、戏剧、美食、艺术装置的大型户外公众文化节，华人可参与演出、市集、品牌快闪及跨文化合作。\n\n原文链接：https://www.i
+LOCATION:IFEMA
+URL:https://www.ifema.es/starlite-madrid
+END:VEVENT
+END:VCALENDAR

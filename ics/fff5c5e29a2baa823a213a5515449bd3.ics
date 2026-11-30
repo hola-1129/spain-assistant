@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fff5c5e29a2baa823a213a5515449bd3@spain-assistant.madrid
+DTSTAMP:20261130T123448Z
+DTSTART;TZID=Europe/Madrid:20261201T000000
+DTEND;TZID=Europe/Madrid:20261201T010000
+SUMMARY:里贝拉建筑师停车场重开启用
+DESCRIPTION:EMT Madrid管理的90个居民专属地下停车位正式启用，仅限持有效abono residente者使用。\n\n原文链接：https:/
+LOCATION:Calle de Barceló, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-de-madrid-reabre-en-diciembre-el-aparcamiento-de-arquitecto-ribera-renovado/
+END:VEVENT
+END:VCALENDAR

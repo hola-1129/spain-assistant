@@ -798,3 +798,34 @@ a.card:hover .card-cta { text-decoration: underline; }
   .action-btn { font-size: .78rem; padding: 7px 12px; }
   .logo-sub { display: none; }
 }
+
+/* ── 多方视角（media_news）──────────────────────────────── */
+.section-note { color: var(--muted, #6b7280); font-size: .85rem; margin: -.4rem 0 .9rem; }
+.media-list { display: grid; gap: 1rem; }
+.card--media { border-top: 3px solid #4338ca; cursor: default; }
+.card .badge.cred-badge { color: #fff !important; font-size: .7rem; border: none; }
+.card .badge.cred-high { background: #15803d !important; }
+.card .badge.cred-mid  { background: #b45309 !important; }
+.card .badge.cred-low  { background: #b91c1c !important; }
+.source-chips { display: flex; flex-wrap: wrap; gap: .35rem; margin: .6rem 0; }
+.source-chip { font-size: .74rem; padding: .15rem .55rem; border-radius: 999px; text-decoration: none;
+               border: 1px solid currentColor; white-space: nowrap; }
+.stance-official     { color: #1d4ed8; }
+.stance-left         { color: #be123c; }
+.stance-center-left  { color: #db2777; }
+.stance-center       { color: #475569; }
+.stance-center-right { color: #2563eb; }
+.stance-right        { color: #1e3a8a; }
+.stance-agency       { color: #0f766e; }
+.stance-factcheck    { color: #7c3aed; font-weight: 600; }
+.media-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .3rem .7rem;
+               margin: .4rem 0 .5rem; font-size: .86rem; }
+.media-facts dt { color: var(--muted, #6b7280); white-space: nowrap; }
+.media-facts dd { margin: 0; }
+.perspectives { font-size: .85rem; margin: .3rem 0 .4rem; }
+.perspectives summary { cursor: pointer; color: #4338ca; }
+.perspectives ul { padding-left: 1.1rem; margin: .4rem 0 0; }
+@media (max-width: 480px) {
+  .media-facts { grid-template-columns: minmax(0, 1fr); gap: .1rem 0; }
+  .media-facts dt { margin-top: .35rem; }
+}

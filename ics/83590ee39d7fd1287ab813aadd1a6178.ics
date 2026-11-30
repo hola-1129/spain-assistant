@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:83590ee39d7fd1287ab813aadd1a6178@spain-assistant.madrid
+DTSTAMP:20261130T123448Z
+DTSTART;TZID=Europe/Madrid:20261226T180000
+DTEND;TZID=Europe/Madrid:20270103T190000
+SUMMARY:Navidiez圣诞艺术季：《复制》与罗西翁音乐会
+DESCRIPTION:马德里Matadero文化中心举办的年度家庭圣诞艺术节，含Animal Religion剧团沉浸式儿童剧《复制》（12月26/27/29日）
+LOCATION:Nave 10 Matadero
+URL:https://diario.madrid.es/blog/notas-de-prensa/copiar-de-animal-religion-y-el-concierto-roscon-con-alice-wonder-protagonizan-la-navidad-en-nave-10-matadero/
+END:VEVENT
+END:VCALENDAR
