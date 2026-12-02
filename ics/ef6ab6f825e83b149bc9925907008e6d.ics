@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef6ab6f825e83b149bc9925907008e6d@spain-assistant.madrid
+DTSTAMP:20261202T080818Z
+DTSTART;TZID=Europe/Madrid:20261218T190000
+DTEND;TZID=Europe/Madrid:20261218T200000
+SUMMARY:卡琳娜致敬音乐会：纪念《新世界》参赛55周年
+DESCRIPTION:西班牙传奇歌手卡琳娜现场演绎《En un mundo nuevo》等经典曲目，回顾其欧洲歌唱大赛参赛历程及音乐生涯。\n\n原文链接：htt
+LOCATION:Centro Cultural Eduardo Úrculo, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/karina-alcala-norte-y-la-programacion-de-navidad-protagonizan-la-cultura-en-tetuan-en-diciembre/
+END:VEVENT
+END:VCALENDAR

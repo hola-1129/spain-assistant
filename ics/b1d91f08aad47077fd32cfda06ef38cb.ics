@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b1d91f08aad47077fd32cfda06ef38cb@spain-assistant.madrid
+DTSTAMP:20261202T080818Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270314
+SUMMARY:Exposager 2027 西班牙农牧业展
+DESCRIPTION:聚焦现代农业、智能养殖与可持续农牧技术，华人采购商可直连西班牙农场、农机及有机食品供应商。\n\n原文链接：https://www.ifem
+LOCATION:IFEMA
+URL:https://www.ifema.es/exposager
+END:VEVENT
+END:VCALENDAR

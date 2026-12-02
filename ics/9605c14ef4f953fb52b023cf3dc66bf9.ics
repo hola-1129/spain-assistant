@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9605c14ef4f953fb52b023cf3dc66bf9@spain-assistant.madrid
+DTSTAMP:20261202T080818Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:伊比尔宠物展（Iberpet）
+DESCRIPTION:西班牙最大宠物行业专业展，聚焦宠物食品、医疗、用品及服务，华人宠物店主、进口商和电商可对接西欧优质供应商。\n\n原文链接：https://
+LOCATION:IFEMA
+URL:https://www.ifema.es/iberpet
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c61f35713f465da10c65c69fb19968ec@spain-assistant.madrid
+DTSTAMP:20261202T080818Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+SUMMARY:ARCOmadrid 国际当代艺术博览会
+DESCRIPTION:全球顶级当代艺术盛会，华人可参展、采购艺术品、对接国际画廊与策展资源，公众亦可购票观展提升艺术素养。\n\n原文链接：https://www
+LOCATION:IFEMA
+URL:https://www.ifema.es/arco/madrid
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:85ce489eaaec0f72a6ff0c9cc6143b84@spain-assistant.madrid
+DTSTAMP:20261202T080818Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:马德里奔驰时装周（MBFW Madrid）
+DESCRIPTION:西班牙顶级时装发布平台，华人服装从业者可对接西欧买手、供应链及媒体资源，部分场次向公众开放。\n\n原文链接：https://www.ife
+LOCATION:IFEMA
+URL:https://www.ifema.es/mbfw-madrid
+END:VEVENT
+END:VCALENDAR

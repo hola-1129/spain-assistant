@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea4302a5cf753d7b85d3acc30bd0fdb6@spain-assistant.madrid
+DTSTAMP:20261202T080818Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270309
+SUMMARY:Coffee Fest 欧洲咖啡展
+DESCRIPTION:欧洲最大专业咖啡展会，聚焦生豆贸易、烘焙技术与连锁加盟，为华人咖啡从业者提供源头采购、设备升级及品牌合作机会。\n\n原文链接：https:
+LOCATION:IFEMA
+URL:https://coffee-fest.com/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4cded7bc02ac947f0532a330a198b07@spain-assistant.madrid
+DTSTAMP:20261202T080818Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270318
+SUMMARY:Winemad 2027（马德里国际葡萄酒展）
+DESCRIPTION:聚焦西班牙及全球优质葡萄酒与烈酒的专业B2B展会，华人酒类从业者可直连产区酒庄、获取进口资质支持及分销渠道资源。\n\n原文链接：https
+LOCATION:IFEMA
+URL:https://www.ifema.es/winemad
+END:VEVENT
+END:VCALENDAR

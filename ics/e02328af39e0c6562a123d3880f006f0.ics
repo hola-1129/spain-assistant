@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e02328af39e0c6562a123d3880f006f0@spain-assistant.madrid
+DTSTAMP:20261202T080818Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:HIP餐饮酒店业展（Horeca）
+DESCRIPTION:西班牙顶级餐饮酒店业B2B展会，华人餐饮店主、食材进口商可直连欧洲供应商、获取新品与合规方案。\n\n原文链接：https://www.if
+LOCATION:IFEMA
+URL:https://www.ifema.es/hip
+END:VEVENT
+END:VCALENDAR

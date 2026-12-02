@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d9d4b1e2a46e15886a926ab2934f4197@spain-assistant.madrid
+DTSTAMP:20261202T080818Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270201
+SUMMARY:巨型Playmobil人物圣诞展
+DESCRIPTION:展出12个高达1.6米的真人比例Playmobil角色模型及60厘米高的超大圣诞马槽，面向所有年龄层免费开放。\n\n原文链接：https:
+LOCATION:Centro Cultural Alfonso Ussía, Valdebebas
+URL:https://diario.madrid.es/blog/notas-de-prensa/hortaleza-recibe-la-navidad-con-una-exposicion-de-playmobil-gigantes/
+END:VEVENT
+END:VCALENDAR
