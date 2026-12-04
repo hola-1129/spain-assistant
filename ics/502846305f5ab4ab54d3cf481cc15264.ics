@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:502846305f5ab4ab54d3cf481cc15264@spain-assistant.madrid
+DTSTAMP:20261204T080751Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:致敬阿尔瓦雷斯·德尔曼萨诺前市长仪式
+DESCRIPTION:马德里市政府与马德里传统团体联合会联合举办，表彰前市长对马德里卡斯蒂索文化的长期支持，适逢查蒂斯舞传入西班牙175周年。\n\n原文链接：h
+LOCATION:Museo de San Isidro
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-y-la-federacion-de-grupos-tradicionales-madrilenos-homenajean-a-alvarez-del-manzano-por-su-apoyo-a-las-costumbres-castizas/
+END:VEVENT
+END:VCALENDAR

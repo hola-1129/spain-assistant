@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1aa96ff49797fbdae4e97e893f7e08a0@spain-assistant.madrid
+DTSTAMP:20261204T080751Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:马德里未来协会第六届全体大会
+DESCRIPTION:马德里副市长伊尔玛·桑斯出席并闭幕，宣布协会2027年行动计划及与市政‘马德里论坛’深化协作机制\n\n原文链接：https://diari
+LOCATION:原文未说明
+URL:https://diario.madrid.es/blog/notas-de-prensa/sanz-subraya-la-importancia-de-la-colaboracion-publico-privada-para-mejorar-la-vida-de-la-gente/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9723375ffd981a44536f329d7f932e13@spain-assistant.madrid
+DTSTAMP:20261204T080751Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:富恩卡兰-埃尔帕尔多区圣诞灯饰点亮仪式暨新马槽揭幕
+DESCRIPTION:由区议员主持，La Frontera协会25名儿童青少年共同倒计时点亮圣诞灯饰；同步揭幕新马槽，由马德里马槽协会主席及圣米格尔堂神父出席\n
+LOCATION:拉瓦瓜达文化中心前广场及富恩卡兰-埃尔帕尔多区政府门口
+URL:https://diario.madrid.es/blog/notas-de-prensa/fuencarral-el-pardo-enciende-la-navidad-con-villancicos-y-un-nuevo-belen/
+END:VEVENT
+END:VCALENDAR
