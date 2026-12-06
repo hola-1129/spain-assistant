@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b855662afa42e55927c6a13e8457ad4a@spain-assistant.madrid
+DTSTAMP:20261206T080554Z
+DTSTART;TZID=Europe/Madrid:20261204T170000
+DTEND;TZID=Europe/Madrid:20261204T190000
+SUMMARY:查马丁区老年中心志愿者表彰仪式
+DESCRIPTION:为纪念国际志愿者日，查马丁区政府在Antonio Mingote老年中心举办志愿者表彰活动，向89名志愿者及管理团队颁发感谢，并呈现弗拉门戈
+LOCATION:Centro de Mayores Antonio Mingote, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/chamberi-agradece-la-dedicacion-de-las-personas-voluntarias-de-los-centros-de-mayores/
+END:VEVENT
+END:VCALENDAR

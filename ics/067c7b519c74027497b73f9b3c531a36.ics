@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:067c7b519c74027497b73f9b3c531a36@spain-assistant.madrid
+DTSTAMP:20261206T080554Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270110
+SUMMARY:活力圣诞系列活动（Navidad Viva）
+DESCRIPTION:覆盖文化、音乐、体育与儿童活动的全区性免费节庆项目，包含戏剧、圣诞颂歌音乐会、匹克球锦标赛、三王见面会等\n\n原文链接：https://d
+LOCATION:马德里市中心区各公共空间
+URL:https://diario.madrid.es/blog/notas-de-prensa/centro-celebra-la-navidad-con-actividades-culturales-musicales-y-deportivas-en-sus-plazas-y-espacios-publicos/
+END:VEVENT
+END:VCALENDAR

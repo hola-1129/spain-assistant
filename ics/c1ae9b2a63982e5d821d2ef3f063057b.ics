@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c1ae9b2a63982e5d821d2ef3f063057b@spain-assistant.madrid
+DTSTAMP:20261206T080554Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:第十四届马德里创业投资论坛（Madrid Emprende）
+DESCRIPTION:10家西班牙本土高潜力初创企业面向70余位私人投资者进行路演，聚焦生物技术、人工智能与深科技领域，旨在促成早期融资合作。\n\n原文链接：h
+LOCATION:马德里市政府总部
+URL:https://diario.madrid.es/blog/notas-de-prensa/biotecnologia-ia-y-soluciones-deeptech-protagonizan-la-xiv-edicion-del-foro-de-inversion-madrid-emprende/
+END:VEVENT
+END:VCALENDAR

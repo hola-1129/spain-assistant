@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4b379be2be315ddccb43f7bf3f597cff@spain-assistant.madrid
+DTSTAMP:20261206T080554Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270106
+SUMMARY:百年圣诞马槽特展
+DESCRIPTION:展出1900年代初制作、经修复并获‘地方重要遗产’认定的54件古典风格圣诞马槽组件，体现瓦伦卡斯区百年节庆传统与社区认同。\n\n原文链接：
+LOCATION:Centro Cultural Lope de Vega, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-centro-cultural-lope-de-vega-expone-un-belen-historico-de-principios-del-siglo-xx/
+END:VEVENT
+END:VCALENDAR

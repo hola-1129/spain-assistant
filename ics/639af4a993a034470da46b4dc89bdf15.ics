@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:639af4a993a034470da46b4dc89bdf15@spain-assistant.madrid
+DTSTAMP:20261206T080554Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270106
+SUMMARY:丽池公园墨西哥大道圣诞光影装置
+DESCRIPTION:融合锻铁拱门、古典长椅与四棵装饰圣诞树的节日装置，以阿尔卡拉门为背景，打造兼具遗产价值与社交传播性的圣诞打卡点。\n\n原文链接：https
+LOCATION:丽池公园墨西哥大道，加拉帕戈斯喷泉周边
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-paseo-de-mexico-se-viste-de-navidad-con-una-nueva-instalacion-ornamental-un-espacio-para-compartir-y-disfrutar-estas-fiestas/
+END:VEVENT
+END:VCALENDAR

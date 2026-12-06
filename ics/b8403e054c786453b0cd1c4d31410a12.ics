@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b8403e054c786453b0cd1c4d31410a12@spain-assistant.madrid
+DTSTAMP:20261206T080554Z
+DTSTART;TZID=Europe/Madrid:20261205T190000
+DTEND;TZID=Europe/Madrid:20261205T200000
+SUMMARY:‘圣诞音乐之魂’系列音乐会：艾诺亚·阿尔特塔独唱会
+DESCRIPTION:著名西班牙女高音艾诺亚·阿尔特塔演唱蒙特萨尔瓦特格、图里纳等作曲家作品及经典圣诞曲目，属Chamberí区官方圣诞文化项目。\n\n原文链接
+LOCATION:Iglesia de Nuestra Señora de los Ángeles, Chamberí, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/chamberi-lleva-la-voz-de-ainhoa-arteta-a-la-programacion-navidena-del-distrito/
+END:VEVENT
+END:VCALENDAR

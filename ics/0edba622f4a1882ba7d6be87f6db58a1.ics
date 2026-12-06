@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0edba622f4a1882ba7d6be87f6db58a1@spain-assistant.madrid
+DTSTAMP:20261206T080554Z
+DTSTART;TZID=Europe/Madrid:20261205T090000
+DTEND;TZID=Europe/Madrid:20270107T210000
+SUMMARY:查马丁区老年中心自制圣诞马槽展
+DESCRIPTION:由查马丁区各公立老年中心会员共同制作的近百件手工圣诞马槽人物及场景装置，展现长者协作与传统技艺传承。\n\n原文链接：https://dia
+LOCATION:Centro Municipal de Mayores Antonio Mingote
+URL:https://diario.madrid.es/blog/notas-de-prensa/chamberi-inaugura-el-belen-creado-por-los-socios-de-sus-centros-de-mayores/
+END:VEVENT
+END:VCALENDAR

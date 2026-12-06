@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a700300ef5111c8d274e80dcf3b137f2@spain-assistant.madrid
+DTSTAMP:20261206T080554Z
+DTSTART;TZID=Europe/Madrid:20261204T090000
+DTEND;TZID=Europe/Madrid:20261204T123000
+SUMMARY:第32届特图安小学生越野赛
+DESCRIPTION:特图安区年度校际体育盛事，1800余名小学生参与越野跑；同步开展宪法条文诵读与反霸凌宣传活动，含手环发放及《西班牙宪法》赠阅。\n\n原文链
+LOCATION:Parque Agustín Rodríguez Sahagún, Tetuán, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/mas-de-1-800-alumnos-de-educacion-primaria-participan-en-el-xxxii-cross-escolar-de-tetuan/
+END:VEVENT
+END:VCALENDAR
