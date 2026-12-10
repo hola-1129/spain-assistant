@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebdb33f3cf694333bc0b01c57a1bd370@spain-assistant.madrid
+DTSTAMP:20261210T080653Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:豪塔莱萨区第三届儿童与青少年议会
+DESCRIPTION:豪塔莱萨区中小学生代表向区议员提交社区改进建议，涵盖交通、体育设施、儿童活动、环境卫生、道路安全、无障碍设施及关爱老年人等议题。\n\n原文
+LOCATION:豪塔莱萨区市政厅全体会议厅
+URL:https://diario.madrid.es/blog/notas-de-prensa/escolares-de-hortaleza-trasladan-sus-propuestas-de-mejora-del-distrito-en-el-iii-pleno-de-la-infancia-y-la-adolescencia/
+END:VEVENT
+END:VCALENDAR

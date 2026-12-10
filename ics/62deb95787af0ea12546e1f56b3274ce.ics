@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62deb95787af0ea12546e1f56b3274ce@spain-assistant.madrid
+DTSTAMP:20261210T080653Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:美术俱乐部总部百年纪念铭牌揭幕仪式
+DESCRIPTION:马德里市长联合文化部门官员为美术俱乐部总部建筑揭幕百年纪念铭牌，表彰其自1926年以来持续百年的文化与知识活动。\n\n原文链接：https
+LOCATION:Círculo de Bellas Artes, Calle de Alcalá 42, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/madrid-reconoce-la-actividad-cultural-e-intelectual-del-circulo-de-bellas-artes-en-el-centenario-de-su-sede-icono-de-antonio-palacios/
+END:VEVENT
+END:VCALENDAR

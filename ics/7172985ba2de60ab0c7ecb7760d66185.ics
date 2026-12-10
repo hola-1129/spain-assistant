@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7172985ba2de60ab0c7ecb7760d66185@spain-assistant.madrid
+DTSTAMP:20261210T080653Z
+DTSTART;TZID=Europe/Madrid:20270310T100000
+DTEND;TZID=Europe/Madrid:20270314T200000
+SUMMARY:Contorno Madrid 艺术节（含4件获奖公共艺术装置首展）
+DESCRIPTION:马德里首届公共艺术奖成果展，4件获奖作品在URJC大学庭院、Alfonso X el Sabio小学、Madroño市政公园及San Cip
+LOCATION:维卡尔瓦罗历史城区4个指定点位
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-premio-de-arte-publico-distingue-cuatro-intervenciones-artisticas-que-podran-verse-en-el-casco-historico-de-vicalvaro/
+END:VEVENT
+END:VCALENDAR

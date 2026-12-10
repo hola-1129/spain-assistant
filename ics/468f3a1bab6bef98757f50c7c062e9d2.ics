@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:468f3a1bab6bef98757f50c7c062e9d2@spain-assistant.madrid
+DTSTAMP:20261210T080653Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270117
+SUMMARY:第四船闸遗迹专题展览
+DESCRIPTION:展示曼萨纳雷斯皇家运河第四船闸考古成果、历史背景及修复过程的临时主题展览\n\n原文链接：https://diario.madrid.es/
+LOCATION:维拉韦尔德区（Villaverde），具体场馆待公布
+URL:https://diario.madrid.es/blog/notas-de-prensa/madrid-recupera-y-pone-en-valor-los-restos-de-la-cuarta-esclusa-del-real-canal-del-manzanares-hallados-en-los-trabajos-del-bosque-metropolitano/
+END:VEVENT
+END:VCALENDAR

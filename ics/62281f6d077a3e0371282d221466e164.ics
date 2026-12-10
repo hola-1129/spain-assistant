@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62281f6d077a3e0371282d221466e164@spain-assistant.madrid
+DTSTAMP:20261210T080653Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270101
+SUMMARY:萨拉米纳中心首批用户入驻
+DESCRIPTION:马德里新设的无家可归者早期干预中心开始分阶段接收首批使用者，首期开放40个床位\n\n原文链接：https://diario.madrid.
+LOCATION:Centro de Acogida Salamina
+URL:https://diario.madrid.es/blog/notas-de-prensa/madrid-duplica-las-plazas-de-acogida-de-personas-sin-hogar-desde-2019-y-prioriza-la-atencion-temprana-para-evitar-la-cronificacion/
+END:VEVENT
+END:VCALENDAR

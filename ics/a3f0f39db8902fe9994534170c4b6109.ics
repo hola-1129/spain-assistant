@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a3f0f39db8902fe9994534170c4b6109@spain-assistant.madrid
+DTSTAMP:20261210T080652Z
+DTSTART;TZID=Europe/Madrid:20251211T193000
+DTEND;TZID=Europe/Madrid:20260110T200000
+SUMMARY:《朱莉小姐》当代改编版话剧
+DESCRIPTION:皮拉尔·巴伦西亚诺执导的当代改编版，以圣胡安之夜为背景，用仪式性舞台语言重释斯特林堡经典中的阶级与性别冲突。\n\n原文链接：https:/
+LOCATION:Sala Jardiel Poncela, Teatro Fernán Gómez
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-teatro-fernan-gomez-estrena-la-senorita-julia-una-version-contemporanea-del-clasico-de-august-strindberg/
+END:VEVENT
+END:VCALENDAR

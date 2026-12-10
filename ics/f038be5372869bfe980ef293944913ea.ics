@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f038be5372869bfe980ef293944913ea@spain-assistant.madrid
+DTSTAMP:20261210T080653Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:2026年弗朗西斯科·德·克维多诗歌奖颁奖典礼
+DESCRIPTION:颁发马德里市年度克维多诗歌奖，表彰诗人亚伯拉罕·格拉赫拉诗集《驯化》，含作者致辞及作品诵读环节\n\n原文链接：https://diario
+LOCATION:Biblioteca Municipal Eugenio Trías, Casa de Fieras del Retiro, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-entrega-a-abraham-gragera-el-premio-de-poesia-francisco-de-quevedo-por-la-domesticacion/
+END:VEVENT
+END:VCALENDAR
