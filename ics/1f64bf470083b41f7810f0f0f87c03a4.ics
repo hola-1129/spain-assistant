@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1f64bf470083b41f7810f0f0f87c03a4@spain-assistant.madrid
+DTSTAMP:20261212T080659Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:圣布拉斯-卡尼列哈斯智力障碍人士篮球锦标赛
+DESCRIPTION:第四届‘残障人士体育月’主题活动，六支来自Cirvite、AFANIAS Canillejas、Fundación Juan XXIII和F
+LOCATION:Centro Deportivo Municipal San Blas
+URL:https://diario.madrid.es/blog/notas-de-prensa/san-blas-canillejas-promueve-el-deporte-inclusivo-con-un-torneo-de-baloncesto-para-personas-con-discapacidad-intelectual/
+END:VEVENT
+END:VCALENDAR

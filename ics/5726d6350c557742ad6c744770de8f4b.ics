@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5726d6350c557742ad6c744770de8f4b@spain-assistant.madrid
+DTSTAMP:20261212T080659Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Ciudad Lineal老年中心志愿者表彰仪式
+DESCRIPTION:为纪念国际志愿者日，Ciudad Lineal区市政厅在La Elipa文化中心举办仪式，向8个老年中心共213名志愿者授予官方认可，并由福
+LOCATION:Centro Cultural La Elipa
+URL:https://diario.madrid.es/blog/notas-de-prensa/los-centros-de-mayores-de-ciudad-lineal-rinden-homenaje-a-sus-voluntarios/
+END:VEVENT
+END:VCALENDAR

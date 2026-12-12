@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab25c124d1ecd8057eeb3a3c30f81fed@spain-assistant.madrid
+DTSTAMP:20261212T080659Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:莫拉塔拉斯区校园圣诞颂歌与马槽比赛颁奖典礼
+DESCRIPTION:为区内13所小学颁发圣诞颂歌与马槽制作比赛奖项，含Senara小学（颂歌一等奖）、Francisco de Luis小学（马槽一等奖）等获奖
+LOCATION:Junta Municipal de Moratalaz
+URL:https://diario.madrid.es/blog/notas-de-prensa/moratalaz-premia-a-los-colegios-senara-y-francisco-de-luis-en-los-certamenes-escolares-de-villancicos-y-belenes-del-distrito/
+END:VEVENT
+END:VCALENDAR

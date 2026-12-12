@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2d6fda2b492742b3e449cde49b57a130@spain-assistant.madrid
+DTSTAMP:20261212T080659Z
+DTSTART;TZID=Europe/Madrid:20261211T100000
+DTEND;TZID=Europe/Madrid:20261211T130000
+SUMMARY:圣诞橱窗设计大赛颁奖暨马槽艺术展开幕
+DESCRIPTION:查马丁区市政厅举办橱窗大赛颁奖仪式，并同步开幕‘当马槽成为艺术’主题展，致敬马槽艺术家José Luis Mayo Lebrija。\n\n
+LOCATION:Centro Cultural Galileo, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/chamberi-premia-la-creatividad-de-los-comercios-con-el-certamen-de-escaparatismo-navideno/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:67414f52bf52a38be62923395da22df7@spain-assistant.madrid
+DTSTAMP:20261212T080659Z
+DTSTART;TZID=Europe/Madrid:20261218T110000
+DTEND;TZID=Europe/Madrid:20270110T220000
+SUMMARY:Usera en Navidad 圣诞系列活动
+DESCRIPTION:涵盖装饰工坊、寻宝游戏、魔术灯光秀、圣诞旋转木马、合唱演出、儿童冬令营等70余项免费活动，面向全年龄段居民\n\n原文链接：https://
+LOCATION:马德里Usera区各主要广场及文化中心
+URL:https://diario.madrid.es/blog/notas-de-prensa/usera-comparte-la-ilusion-de-la-navidad-con-una-programacion-para-todos-los-publicos/
+END:VEVENT
+END:VCALENDAR

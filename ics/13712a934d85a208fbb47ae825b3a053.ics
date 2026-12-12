@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:13712a934d85a208fbb47ae825b3a053@spain-assistant.madrid
+DTSTAMP:20261212T080659Z
+DTSTART;TZID=Europe/Madrid:20270104T180000
+DTEND;TZID=Europe/Madrid:20270104T203000
+SUMMARY:莫拉塔拉斯三王巡游
+DESCRIPTION:含无障碍专区（针对行动不便、听障及自闭症儿童），巡游路线覆盖Avenida de Moratalaz、Plaza del Arte等核心区域
+LOCATION:莫拉塔拉斯区主干道及Plaza del Arte
+URL:https://diario.madrid.es/blog/notas-de-prensa/moratalaz-se-llena-de-musica-belenes-y-propuestas-infantiles-por-navidad/
+END:VEVENT
+END:VCALENDAR

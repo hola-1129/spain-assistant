@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16f7ee703ad0c9bcd0e5d47159d7e399@spain-assistant.madrid
+DTSTAMP:20261212T080659Z
+DTSTART;TZID=Europe/Madrid:20261211T090000
+DTEND;TZID=Europe/Madrid:20270109T210000
+SUMMARY:马德里圣诞马槽协会手工马槽展
+DESCRIPTION:由1945年成立的马德里圣诞马槽协会制作的两处传统手工圣诞马槽联展，展现马德里百年belén艺术传承。\n\n原文链接：https://di
+LOCATION:Centro Cultural Clara del Rey 和 Centro Cultural Puerta de Toledo
+URL:https://diario.madrid.es/blog/notas-de-prensa/centro-pone-en-valor-el-patrimonio-belenista-madrileno-con-dos-nacimientos-en-el-distrito/
+END:VEVENT
+END:VCALENDAR

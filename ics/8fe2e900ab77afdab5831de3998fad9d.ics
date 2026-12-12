@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8fe2e900ab77afdab5831de3998fad9d@spain-assistant.madrid
+DTSTAMP:20261212T080659Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:教皇利奥十四世访问纪念奖章颁发仪式
+DESCRIPTION:马德里总主教何塞·科沃向马德里市政府代表阿尔穆德娜·马伊略颁发纪念奖章，表彰其在2026年6月教皇利奥十四世访问期间的协作贡献。\n\n原文
+LOCATION:Seminario Conciliar, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-de-madrid-reconocido-por-la-archidiocesis-de-madrid-con-la-medalla-conmemorativa-de-la-visita-del-papa-leon-xiv/
+END:VEVENT
+END:VCALENDAR

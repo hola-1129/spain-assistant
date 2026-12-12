@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51023ecf73a1b07d028c66e9c89b46ca@spain-assistant.madrid
+DTSTAMP:20261212T080659Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:SELUR成立25周年纪念活动
+DESCRIPTION:马德里市长Almeida主持的官方纪念仪式，表彰SELUR员工及技术支持团队，回顾25年服务历程与重大应急响应案例。\n\n原文链接：htt
+LOCATION:Invernadero de Arganzuela, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/madrid-celebra-los-25-anos-del-servicio-de-limpieza-urgente-selur-que-ha-realizado-135-millones-de-intervenciones-y-atendido-mas-de-60-000-eventos/
+END:VEVENT
+END:VCALENDAR
