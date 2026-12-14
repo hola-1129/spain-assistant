@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3949a41a7e360d0261e921c1391b2b09@spain-assistant.madrid
+DTSTAMP:20261214T080336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:查马丁区室内足球明星赛颁奖暨友谊赛
+DESCRIPTION:查马丁区市政委员会主办的年度青少年体育庆典，表彰2025-2026学年市政体育比赛优胜校队，开展Benjamín与Alevín组别室内足球友
+LOCATION:CEIP Rufino Blanco
+URL:https://diario.madrid.es/blog/notas-de-prensa/chamberi-reconoce-a-los-jovenes-deportistas-del-torneo-de-las-estrellas-de-futbol-sala/
+END:VEVENT
+END:VCALENDAR

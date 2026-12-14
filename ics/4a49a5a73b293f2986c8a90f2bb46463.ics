@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4a49a5a73b293f2986c8a90f2bb46463@spain-assistant.madrid
+DTSTAMP:20261214T080336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:马德里市政府获颁民防与应急功绩勋章仪式
+DESCRIPTION:马德里自治区在阿尔科本达斯举行授勋仪式，向马德里市政府颁发‘民防与应急功绩勋章’，表彰其在2024年夏季山火期间的跨部门应急协作表现。\n\
+LOCATION:阿尔科本达斯
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-condecorado-con-la-medalla-al-merito-en-proteccion-civil-y-emergencias/
+END:VEVENT
+END:VCALENDAR

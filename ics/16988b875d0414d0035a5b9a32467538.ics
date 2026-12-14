@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16988b875d0414d0035a5b9a32467538@spain-assistant.madrid
+DTSTAMP:20261214T080336Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:2026马德里圣诞海报免费领取暨作者签售活动
+DESCRIPTION:免费发放1000张由建筑师兼插画师Pablo García Conde-Corbal（艺名Poliño Trapalleiro）设计的官方圣
+LOCATION:CentroCentro
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-reparte-gratuitamente-1-000-ejemplares-del-cartel-de-la-navidad-de-madrid/
+END:VEVENT
+END:VCALENDAR
