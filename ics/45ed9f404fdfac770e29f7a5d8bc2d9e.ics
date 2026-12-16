@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:45ed9f404fdfac770e29f7a5d8bc2d9e@spain-assistant.madrid
+DTSTAMP:20261216T080744Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:REBUILD 2027：西班牙国际建筑展
+DESCRIPTION:聚焦可持续建筑、智能建造与绿色材料，为在西华人建材供应商、工程承包商及新能源集成商提供技术对接与项目合作机会。\n\n原文链接：https:
+LOCATION:IFEMA
+URL:https://www.ifema.es/rebuild
+END:VEVENT
+END:VCALENDAR

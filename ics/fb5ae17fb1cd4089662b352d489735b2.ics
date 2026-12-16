@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fb5ae17fb1cd4089662b352d489735b2@spain-assistant.madrid
+DTSTAMP:20261216T080744Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:马德里市政府与西班牙足协签署国家足球博物馆合作备忘录
+DESCRIPTION:签署仪式标志着国家足球博物馆项目进入可行性研究阶段，选址锁定为蒙克洛亚广场的市级历史建筑Cúpula de Moncloa。\n\n原文链接
+LOCATION:Cúpula de Moncloa, Plaza de la Moncloa, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-y-la-rfef-firman-un-protocolo-para-la-creacion-del-museo-del-futbol-espanol/
+END:VEVENT
+END:VCALENDAR

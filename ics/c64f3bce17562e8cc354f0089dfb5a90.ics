@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c64f3bce17562e8cc354f0089dfb5a90@spain-assistant.madrid
+DTSTAMP:20261216T080744Z
+DTSTART;TZID=Europe/Madrid:20261201T090000
+DTEND;TZID=Europe/Madrid:20261223T210000
+SUMMARY:Buzón de los Deseos（圣诞心愿信箱）
+DESCRIPTION:市民可在指定报亭投递写给Papá Noel（12月）和Reyes Magos（1月5日前）的信件，报亭设专用信箱并提供节日装饰氛围。\n\n
+LOCATION:马德里市55个参与报亭（主发布点：Calle de Alcalá, 594）
+URL:https://diario.madrid.es/blog/notas-de-prensa/los-quioscos-madrilenos-se-suman-al-buzon-de-los-deseos-para-recoger-las-cartas-a-papa-noel-y-los-reyes-magos/
+END:VEVENT
+END:VCALENDAR

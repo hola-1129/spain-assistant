@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:11ecb22aca79b1426ba631a5094c177b@spain-assistant.madrid
+DTSTAMP:20261216T080744Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270517
+SUMMARY:‘Por el lomo de un paisaje con patas’ 卡洛斯·弗朗哥个展
+DESCRIPTION:展出西班牙当代重要画家卡洛斯·弗朗哥近15年60余件绘画、素描及速写本，涵盖‘庆典’‘神谕’‘神圣秩序’‘道德动物’四大主题，含多件马德里首
+LOCATION:CentroCentro, planta 5
+URL:https://diario.madrid.es/blog/notas-de-prensa/centrocentro-recorre-los-ultimos-15-anos-de-creacion-de-carlos-franco-en-la-exposicion-por-el-lomo-de-un-paisaje-con-patas/
+END:VEVENT
+END:VCALENDAR

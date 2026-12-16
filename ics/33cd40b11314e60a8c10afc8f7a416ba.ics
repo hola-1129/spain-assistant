@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:33cd40b11314e60a8c10afc8f7a416ba@spain-assistant.madrid
+DTSTAMP:20261216T080744Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:II Certamen de Danza de Tetuán 颁奖典礼
+DESCRIPTION:特图安区市政委员保罗·戈麦斯-安古洛主持颁奖，颁发最佳舞者、最佳编舞及乌尔库洛文化中心驻地艺术家奖项\n\n原文链接：https://dia
+LOCATION:Salón de Plenos de la Junta Municipal de Tetuán
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-ii-certamen-de-danza-de-tetuan-premia-a-las-bailarinas-ines-narvaez-y-dunia-martinez/
+END:VEVENT
+END:VCALENDAR

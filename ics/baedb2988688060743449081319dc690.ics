@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baedb2988688060743449081319dc690@spain-assistant.madrid
+DTSTAMP:20261216T080744Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:阿甘苏埃拉区圣诞贺卡比赛颁奖暨六校颂歌音乐会
+DESCRIPTION:在彼得潘梦幻布景中举行，含贺卡比赛颁奖及San José、SEI Dos Parques等六所小学合唱团表演。\n\n原文链接：https:
+LOCATION:Espacio Delicias
+URL:https://diario.madrid.es/blog/notas-de-prensa/arganzuela-celebra-la-navidad-en-los-centros-educativos-con-el-certamen-de-tarjetas-navidenas-y-de-villancicos-del-distrito/
+END:VEVENT
+END:VCALENDAR
