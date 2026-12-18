@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:983fc51334ae39a87d18ed06b6d67271@spain-assistant.madrid
+DTSTAMP:20261218T080802Z
+DTSTART;TZID=Europe/Madrid:20261217T100000
+DTEND;TZID=Europe/Madrid:20261217T140000
+SUMMARY:‘No a la publicidad sexista’宣传点启用
+DESCRIPTION:Ciudad Lineal区政府在Ascao地铁站设立临时宣传点，发放反性别歧视车载香氛，倡导居民主动抵制街头招嫖广告。\n\n原文链接：h
+LOCATION:Estación de Metro de Ascao, Ciudad Lineal, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/la-campana-no-a-la-publicidad-sexista-de-ciudad-lineal-llega-a-pueblo-nuevo/
+END:VEVENT
+END:VCALENDAR

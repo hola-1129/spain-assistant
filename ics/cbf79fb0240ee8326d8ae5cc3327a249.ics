@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cbf79fb0240ee8326d8ae5cc3327a249@spain-assistant.madrid
+DTSTAMP:20261218T080802Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:七座记者纪念长椅揭幕仪式
+DESCRIPTION:马德里市长与文化体育旅游委员共同揭幕七处新设纪念长椅，致敬Colmenarejo、del Pozo、Gallego-Díaz、Ónega、L
+LOCATION:马德里丽池公园（具体位置未说明）
+URL:https://diario.madrid.es/blog/notas-de-prensa/madrid-dedica-siete-nuevos-bancos-del-retiro-a-los-periodistas-colmenarejo-del-pozo-gallego-diaz-onega-leguineche-nasarre-y-fernando-sanz/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37c353eaffc1ecddf58cae7de507ce6b@spain-assistant.madrid
+DTSTAMP:20261218T080802Z
+DTSTART;TZID=Europe/Madrid:20261217T090000
+DTEND;TZID=Europe/Madrid:20261217T120000
+SUMMARY:Usera区第四届圣诞庆典颁奖典礼
+DESCRIPTION:Usera区为辖区内中小学颁发圣诞马槽、颂歌及贺卡比赛奖项的年度庆典活动\n\n原文链接：https://diario.madrid.es/
+LOCATION:Centro de Ocio y Asesoramiento Juvenil Pipo Velasco
+URL:https://diario.madrid.es/blog/notas-de-prensa/usera-premia-el-espiritu-navideno-de-sus-colegios-en-la-iv-gala-de-navidad-del-distrito/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ac6dba3cef52bd5654ab5cc57a4c1abd@spain-assistant.madrid
+DTSTAMP:20261218T080802Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:第28届富恩卡兰-埃尔帕尔多教育机构圣诞马槽大赛颁奖典礼
+DESCRIPTION:为区内22所教育机构颁发圣诞马槽创作奖项，含综合奖及四大主题专项奖。\n\n原文链接：https://diario.madrid.es/bl
+LOCATION:阿尔弗雷多·克劳斯文化中心展览厅（Sala de Exposiciones del Centro Cultural Alfredo Krau
+URL:https://diario.madrid.es/blog/notas-de-prensa/el-colegio-breogan-recibe-el-primer-premio-del-xxviii-certamen-de-belenes-de-centros-educativos-de-fuencarral-el-pardo/
+END:VEVENT
+END:VCALENDAR

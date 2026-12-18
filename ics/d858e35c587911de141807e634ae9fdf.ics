@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d858e35c587911de141807e634ae9fdf@spain-assistant.madrid
+DTSTAMP:20261218T080802Z
+DTSTART;TZID=Europe/Madrid:20261218T200000
+DTEND;TZID=Europe/Madrid:20270104T210000
+SUMMARY:马德里圣诞全城艺术季
+DESCRIPTION:涵盖弗拉门戈、古典乐、灵魂乐、放克、爵士与福音音乐的免费圣诞主题演出季，分布于教堂、花园、广场及历史建筑阳台等公共空间。\n\n原文链接：h
+LOCATION:马德里全市多点
+URL:https://diario.madrid.es/blog/notas-de-prensa/madrid-celebra-la-navidad-con-musica-y-artes-escenicas-por-toda-la-ciudad/
+END:VEVENT
+END:VCALENDAR

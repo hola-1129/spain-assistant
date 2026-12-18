@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa691a9a7a031d75c2ccd28fb5e6e369@spain-assistant.madrid
+DTSTAMP:20261218T080802Z
+DTSTART;TZID=Europe/Madrid:20261217T原文未说明00
+DTEND;TZID=Europe/Madrid:20261217T原文未说明00
+SUMMARY:马德里儿童议会2026
+DESCRIPTION:69名6-12岁儿童代表马德里21个行政区，在市政会议厅向议员提交关于城市治理的提案，涵盖城市规划、环保、教育、交通等领域。\n\n原文链接
+LOCATION:Palacio de Cibeles, Salón de Sesiones
+URL:https://diario.madrid.es/blog/notas-de-prensa/menores-de-entre-6-y-12-anos-exponen-sus-propuestas-para-la-ciudad-en-el-pleno-infantil/
+END:VEVENT
+END:VCALENDAR

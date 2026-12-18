@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0085f021ccaa67eec307a3a813dbe543@spain-assistant.madrid
+DTSTAMP:20261218T080802Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261219
+SUMMARY:查马丁区回收玩具作品展
+DESCRIPTION:展示查马丁区各小学学生制作的环保回收玩具作品，系该区年度校园艺术竞赛成果之一\n\n原文链接：https://diario.madrid.e
+LOCATION:Centro Cultural Galileo
+URL:https://diario.madrid.es/blog/notas-de-prensa/chamberi-reparte-12-000-euros-en-premios-en-los-certamenes-escolares-y-artisticos-del-distrito/
+END:VEVENT
+END:VCALENDAR

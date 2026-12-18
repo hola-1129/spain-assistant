@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55b79999869cd5864d02d30b8eef4a5c@spain-assistant.madrid
+DTSTAMP:20261218T080801Z
+DTSTART;TZID=Europe/Madrid:20261217T180000
+DTEND;TZID=Europe/Madrid:20261217T200000
+SUMMARY:特图安区圣诞亮灯仪式暨颂歌音乐会
+DESCRIPTION:特图安区政府主办的圣诞季开幕活动，含官方亮灯仪式、JANA青年合唱团颂歌表演，及‘甜蜜圣诞’美食音乐节启动。\n\n原文链接：https:/
+LOCATION:Avenida del Presidente Carmona, Tetuán, Madrid
+URL:https://diario.madrid.es/blog/notas-de-prensa/tetuan-inaugura-la-navidad-con-un-concierto-de-villancicos-y-el-encendido-de-luces-en-la-avenida-del-presidente-carmona/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spain Assistant//Madrid Local Briefing//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3fcefdd9489ee3234435a597e04cd763@spain-assistant.madrid
+DTSTAMP:20261218T080802Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270105
+SUMMARY:富恩卡腊尔-埃尔帕尔多区2026圣诞系列活动‘Sigue la Estrella’
+DESCRIPTION:涵盖街头音乐会、儿童剧场、手工艺市集、圣诞马槽展及三王节花车巡游的综合性圣诞公共活动计划\n\n原文链接：https://diario.ma
+LOCATION:马德里富恩卡腊尔-埃尔帕尔多区全域
+URL:https://diario.madrid.es/blog/notas-de-prensa/fuencarral-el-pardo-celebra-la-navidad-con-cabalgatas-musica-y-teatro-infantil/
+END:VEVENT
+END:VCALENDAR
